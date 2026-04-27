@@ -33,5 +33,78 @@
                 </Rectangle>
             </Canvas>
         </TabItem>
+        <TabItem Header="Vonal" 
+                 FontSize="22" 
+                 Width="150">
+            <Canvas>
+                <Line 
+                    Margin="0,10,0,0"
+                    X1="50"
+                      Y1="0"
+                      X2="50"
+                      Y2="300"
+                      Stroke="White"
+                      StrokeThickness="5"                      
+                      ></Line>
+                <Line
+                    Margin="0,7.5,0,0"
+                    X1="50"
+                    Y1="300"
+                    X2="600"
+                    Y2="300"
+                    Stroke="White"
+                    StrokeThickness="5"
+                    ></Line>
+                <Rectangle
+                    Canvas.Left="200"
+                    Canvas.Top="125"
+                    
+                    Width="20" Height="180" Fill="DarkRed"  ></Rectangle>
+            </Canvas>
+
+
+
+        </TabItem>
+        <TabItem Header="Sokszög" FontSize="22" Width="150">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition></ColumnDefinition>
+                    <ColumnDefinition></ColumnDefinition>
+                    <ColumnDefinition></ColumnDefinition>
+
+                </Grid.ColumnDefinitions>
+                <Polygon 
+                    Grid.Column="0"
+                    Points="100,10 200,100 0,100"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center"
+                         Fill="Yellow"
+                         Stroke="Red"
+                         StrokeThickness="5"
+                         ></Polygon>
+                <Polygon Grid.Column="1"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center"
+                         Fill="Green"
+                         Stroke="Black"
+                         StrokeThickness="5"
+                         Points="75,10 130,55 110,120 40,120 20,55"
+                         ></Polygon>
+                <Polygon
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Top"
+                    Fill="Red"
+                    Stroke="Red"
+                    StrokeThickness="5"
+                    Grid.Column="2"
+                    Points="75,15 88.5,56.5 132,56.5 97,82.5 
+                    110.5,123.5 78,98 39.5,123.5 53,82.5 18,56.5 61.5,56.5" Margin="0,132,0,0"
+                    ></Polygon>
+
+
+            </Grid>
+
+        </TabItem>
+
     </TabControl>
 </Window>
